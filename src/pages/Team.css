@@ -1,0 +1,87 @@
+/* src/pages/Team.css */
+
+.team-page .grid {
+  gap: 2rem 1.5rem;
+}
+
+.join-team-section {
+  background-color: white;
+}
+
+.join-team-card {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.join-team-card h2 {
+  margin-bottom: 1rem;
+}
+
+.join-team-card .lead {
+  margin-bottom: 1.5rem;
+}
+
+.join-team-card > p {
+  text-align: left;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+  text-align: left;
+}
+
+.role-item {
+  padding: 1.5rem;
+  background-color: var(--bg-primary);
+  border-radius: 0.5rem;
+  border-left: 3px solid var(--smith-navy);
+}
+
+.role-item h4 {
+  color: var(--smith-navy);
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.role-item p {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .team-page .grid-cols-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .team-page .grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-page .grid {
+    gap: 1.5rem 1rem;
+  }
+
+  .join-team-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .roles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-page .grid-cols-4 {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,149 @@
+/* src/pages/LaunchEvent.css */
+
+.event-hero {
+  background: linear-gradient(135deg, var(--smith-navy) 0%, #003d82 100%);
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.event-hero h1 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.event-hero .lead {
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.event-details-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.event-details-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.event-details-card > p {
+  text-align: center;
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+}
+
+.event-info {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 2rem;
+  background-color: var(--bg-primary);
+  border-radius: 0.5rem;
+}
+
+.info-item {
+  text-align: center;
+}
+
+.info-item strong {
+  display: block;
+  color: var(--smith-navy);
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.info-item p {
+  color: var(--text-primary);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.stats-section {
+  background-color: white;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.image-placeholder {
+  aspect-ratio: 4/3;
+  background-color: var(--bg-primary);
+  border: 2px dashed var(--border-color);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+}
+
+.image-note {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.thank-you-section {
+  background-color: var(--bg-primary);
+}
+
+.thank-you-card {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.thank-you-card h3 {
+  text-align: left;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.sponsors-list {
+  text-align: left;
+  margin-left: 2rem;
+  color: var(--text-primary);
+}
+
+.sponsors-list li {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.stay-connected {
+  background: linear-gradient(135deg, var(--smith-navy) 0%, #003d82 100%);
+  color: white;
+}
+
+.stay-connected h2 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.stay-connected .lead {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .event-info {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-info {
+    grid-template-columns: 1fr;
+  }
+}
