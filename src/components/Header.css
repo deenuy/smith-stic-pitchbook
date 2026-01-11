@@ -23,7 +23,28 @@
   text-decoration: none;
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  transition: opacity 0.2s;
+}
+
+.logo:hover {
+  opacity: 0.85;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.logo-image-placeholder {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-image-placeholder svg {
+  display: block;
 }
 
 .logo-text {
@@ -187,8 +208,17 @@
 }
 
 @media (max-width: 640px) {
+  .logo-image-placeholder svg {
+    width: 32px;
+    height: 32px;
+  }
+
   .logo-main {
     font-size: 1.25rem;
+  }
+
+  .logo-sub {
+    font-size: 0.6875rem;
   }
 
   .support-banner .container {

@@ -8,19 +8,20 @@
 
 main {
   flex: 1;
-  padding-top: 80px; /* Account for fixed header */
+  padding-top: 120px; /* Account for fixed header + support banner */
 }
 
 /* Page Hero - Cleaner, minimal */
 .page-hero {
   background-color: white;
-  padding: 2.5rem 0;
+  padding: 1.5rem 0;
   border-bottom: 1px solid var(--border-color);
 }
 
 .page-hero h1 {
   font-size: 2rem;
   margin-bottom: 0.75rem;
+  margin-top: 1.25rem;
   font-weight: 600;
 }
 
@@ -209,6 +210,10 @@ main {
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
+  main {
+    padding-top: 140px; /* Extra space for mobile header variations */
+  }
+
   .page-hero h1 {
     font-size: 1.75rem;
   }

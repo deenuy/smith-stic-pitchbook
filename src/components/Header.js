@@ -21,11 +21,23 @@ function Header() {
     <header className="header">
       <div className="container">
         <nav className="navbar">
-          {/* Logo and Title */}
+          {/* Logo Section */}
           <Link to="/" className="logo">
-            <div className="logo-text">
-              <span className="logo-main">STIC Pitchbook</span>
-              <span className="logo-sub">by Smith School of Business</span>
+            <div className="logo-container">
+              {/* Smith Logo */}
+              <div className="logo-image-placeholder">
+                <img 
+                  src="/images/logos/smith-vertical-logo-blue.svg" 
+                  alt="Smith School of Business"
+                  width="80"
+                />
+              </div>
+              
+              {/* Logo Text */}
+              <div className="logo-text">
+                <span className="logo-main">STIC Pitchbook</span>
+                <span className="logo-sub">by Smith School of Business</span>
+              </div>
             </div>
           </Link>
 

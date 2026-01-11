@@ -6,16 +6,18 @@ import './SubmitStartup.css';
 const MICROSOFT_FORM_URL = 'https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?prevorigin=Marketing&origin=NeoPortalPage&subpage=design&id=O8se1rE41UKCxO-yg4uSXM5_ILd3mMZKmnyxxrxPZEZUQTlWSDA0TFlUUFdOWUpFTUNPNEVHS0ZHRy4u&topview=Prefill';
 
 function SubmitStartup() {
-  // Auto-redirect immediately
+  // Auto-redirect to new tab immediately
   useEffect(() => {
-    window.location.href = MICROSOFT_FORM_URL;
+    window.open(MICROSOFT_FORM_URL, '_blank');
+    // Optionally navigate back
+    window.history.back();
   }, []);
 
   return (
     <div className="submit-startup-page">
       <div className="redirect-container">
         <div className="spinner"></div>
-        <p>Redirecting to submission form...</p>
+        <p>Opening submission form in new tab...</p>
       </div>
     </div>
   );
