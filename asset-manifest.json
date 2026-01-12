@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smith-stic-pitchbook/static/css/main.42d06244.css",
+    "main.js": "/smith-stic-pitchbook/static/js/main.b8c465b2.js",
+    "index.html": "/smith-stic-pitchbook/index.html",
+    "main.42d06244.css.map": "/smith-stic-pitchbook/static/css/main.42d06244.css.map",
+    "main.b8c465b2.js.map": "/smith-stic-pitchbook/static/js/main.b8c465b2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.42d06244.css",
+    "static/js/main.b8c465b2.js"
+  ]
+}
