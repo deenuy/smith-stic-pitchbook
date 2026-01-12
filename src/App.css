@@ -14,14 +14,13 @@ main {
 /* Page Hero - Cleaner, minimal */
 .page-hero {
   background-color: white;
-  padding: 1.5rem 0;
+  padding: 2.5rem 0;
   border-bottom: 1px solid var(--border-color);
 }
 
 .page-hero h1 {
   font-size: 2rem;
   margin-bottom: 0.75rem;
-  margin-top: 1.25rem;
   font-weight: 600;
 }
 

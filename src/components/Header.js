@@ -53,9 +53,6 @@ function Header() {
                 </Link>
               </li>
             ))}
-            <li>
-              <a href="#login" className="btn-login">Login</a>
-            </li>
           </ul>
 
           {/* Mobile Menu Button */}
@@ -84,9 +81,6 @@ function Header() {
                 </Link>
               </li>
             ))}
-            <li>
-              <a href="#login" className="btn-login">Login</a>
-            </li>
           </ul>
         )}
       </div>

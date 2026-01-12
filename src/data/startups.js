@@ -8,7 +8,7 @@ const startups = [
     description: "Research writing tool for academics",
     industry: "Technology",
     stage: "Revenue",
-    affiliation: "Yale School of Medicine",
+    affiliation: "Smith School of Business",
     tags: ["Technology"],
     website: "https://example.com",
     lookingFor: "Looking for investments, hiring interns."
@@ -30,7 +30,7 @@ const startups = [
     description: "Daemo AI = painkiller for natural-language-based AI Agents",
     industry: "Technology",
     stage: "Pre-revenue",
-    affiliation: "Yale College",
+    affiliation: "Smith School of Business",
     tags: ["Technology"],
     website: "https://example.com",
     lookingFor: "Looking for talented, driven interns for the summer 2025! Based in SF, but open to remote as well."
@@ -41,7 +41,7 @@ const startups = [
     description: "All-in-one recruiting, screening and scheduling platform for research labs",
     industry: "Technology",
     stage: "Building",
-    affiliation: "Yale College",
+    affiliation: "Smith School of Business",
     tags: ["Technology"],
     website: null,
     lookingFor: "Looking for a technical co-founder to help me build out the prototype to take to investors."
